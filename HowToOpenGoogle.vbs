@@ -1,0 +1,1 @@
+x=msgbox("Open your browser and type www.google.com",0+32, "HowToOpenGoogle")

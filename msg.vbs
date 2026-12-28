@@ -1,0 +1,1 @@
+x=msgbox("Yo GPU fried bruv", 0+16, "R.I.P 1060")

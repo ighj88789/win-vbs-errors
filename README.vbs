@@ -1,0 +1,1 @@
+x=msgbox("This is a collection of VBScript error files for Windows.",0+32, "README")
